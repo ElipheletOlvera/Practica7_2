@@ -1,0 +1,92 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; 
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+body {
+    /* La imagen de fondo se ajustará al tamaño de la ventana (cover) y estará fija */
+    background-image: url('images/art-background4.jpg'); 
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover; 
+    background-attachment: fixed; 
+}
+
+/* ---------------------------------------------------------------------- */
+/* BLOQUE DE TÍTULO (Blanco Semi-Transparente y Ancho Fijo) */
+/* ---------------------------------------------------------------------- */
+
+#header-container {
+    /* Fondo: Blanco con 90% de opacidad */
+    background-color: rgba(255, 255, 255, 0.9); 
+    padding: 15px;
+    /* ANCHO FIJO: 300px */
+    width: 300px; 
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+#header-container h1 {
+    font-family: 'Six Caps', Impact, sans-serif; 
+    margin: 0;
+    color: #000;
+    /* TAMAÑO DE FUENTE FIJO */
+    font-size: 3em; 
+}
+
+#header-container p {
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* ---------------------------------------------------------------------- */
+/* BLOQUE EN CONSTRUCCIÓN (Transparencia Dividida y Ancho Fijo) */
+/* ---------------------------------------------------------------------- */
+
+#construction-block {
+    /* PARTE SUPERIOR TRANSPARENTE: Opacidad 0.8 */
+    background-color: rgba(255, 255, 255, 0.6); 
+    /* ANCHO FIJO: 450px */
+    width: 450px; 
+    padding: 20px;
+    padding-bottom: 0; /* Necesario para que la base blanca no tenga padding superior */
+    margin-top: 50px;
+    margin-left: 60px;
+}
+
+#construction-block h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #666;
+    padding-bottom: 5px;
+}
+
+.countdown-box {
+    background-color: #666;
+    color: #fff;
+    padding: 8px 15px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    /* PARTE INFERIOR BLANCA Y SÓLIDA: Opacidad 0.95 */
+    background-color: rgba(255, 255, 255, 0.90);
+    
+    /* Padding para la base blanca */
+    padding: 15px 20px; 
+    
+    /* MÁRGENES NEGATIVOS para que la base blanca cubra todo el ancho (450px) */
+    margin: 0px -20px 0px -20px; 
+    
+    border-top: 1px solid #ccc;
+    
+    /* Asegura que la base ocupe 450px (410px de contenido + 40px de margen negativo) */
+    width: calc(100% + 0px);
+}
